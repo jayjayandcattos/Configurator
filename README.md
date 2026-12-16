@@ -1,4 +1,4 @@
-# KotseBroom: Automobili Lamborghini Configurator
+# Lamborghini Configurator
 
 A 3D supercar configurator built to look and feel like an official **three.js example page** — warm
 paper, blueprint grid, hairline rules, a docs sidebar and a live inspector — rather than a generic
@@ -12,7 +12,7 @@ dark-mode "luxury" HUD.
   panel with live object/material/camera properties, a syntax-highlighted code readout that rewrites
   itself from state, and a status bar reporting real FPS / triangle / draw-call counts.
 - **Interactive 3D engine:** React Three Fiber + `@react-three/drei` with a lightformer studio
-  environment, infinite measurement grid, soft contact shadows and orbit/zoom controls.
+  environment, infinite measurement grid, soft contact#  shadows and orbit/zoom controls.
 - **Real paint tinting:** each GLB's body-paint material is matched by name and re-tinted, so the
   swatches genuinely repaint the car (and re-tint the whole UI accent).
 - **Scene flags:** wireframe, grid, contact shadows and auto-rotate are all switchable — from the
